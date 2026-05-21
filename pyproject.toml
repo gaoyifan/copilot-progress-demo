@@ -1,0 +1,17 @@
+[project]
+name = "copilot-progress-demo"
+version = "0.1.0"
+description = "Interactive demo for the Copilot CLI terminal progress effect"
+readme = "README.md"
+authors = [
+    { name = "Yifan Gao", email = "git@yfgao.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+copilot-progress-demo = "copilot_progress_demo:main"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
