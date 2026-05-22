@@ -7,7 +7,9 @@ authors = [
     { name = "Yifan Gao", email = "git@yfgao.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "textual>=8.2.7",
+]
 
 [project.scripts]
 copilot-progress-demo = "copilot_progress_demo:main"
